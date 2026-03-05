@@ -101,9 +101,11 @@ export function AboutPageContent() {
                 <div className="absolute inset-4 bg-gradient-to-br from-primary/20 to-accent/20 rounded-3xl" />
                 <div className="absolute inset-0 bg-card border border-border rounded-3xl overflow-hidden">
                   <div className="absolute inset-0 flex items-center justify-center bg-muted">
-                    <span className="text-9xl font-bold text-muted-foreground/10">
-                      {siteConfig.name.charAt(0)}
-                    </span>
+                    <img
+                      src="/mohid.jpeg"
+                      alt={siteConfig.name}
+                      className="w-full h-full object-cover"
+                    />
                   </div>
                 </div>
                 {/* Floating badges */}
@@ -119,7 +121,7 @@ export function AboutPageContent() {
                   animate={{ y: [0, 10, 0] }}
                   transition={{ duration: 4, repeat: Infinity, delay: 0.5 }}
                 >
-                  <span className="text-sm font-medium">6+ Years Experience</span>
+                  <span className="text-sm font-medium">5+ Years Experience</span>
                 </motion.div>
               </div>
             </motion.div>
@@ -136,7 +138,7 @@ export function AboutPageContent() {
               </h2>
               <div className="space-y-4 text-muted-foreground">
                 <p>
-                  With over 6 years of experience in search engine optimization, I've helped
+                  With over 5 years of experience in search engine optimization, I've helped
                   businesses across various industries achieve remarkable growth in organic
                   traffic and revenue.
                 </p>

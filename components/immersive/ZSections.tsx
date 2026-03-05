@@ -64,10 +64,10 @@ export function ZHeroSection() {
 // Highlights Section
 export function ZHighlightsSection() {
   const highlights = [
-    { title: 'Technical SEO', description: 'Site architecture, Core Web Vitals, crawlability optimization' },
-    { title: 'Content Strategy', description: 'Keyword research, content planning, semantic optimization' },
-    { title: 'Link Building', description: 'White-hat outreach, digital PR, authority building' },
-    { title: 'Analytics & Reporting', description: 'Custom dashboards, ROI tracking, actionable insights' },
+    { title: 'Local SEO', description: 'GMB optimization, local citations, and geo-targeted strategies for regional dominance.' },
+    { title: 'Website SEO', description: 'Technical audits, site speed, and conversion-focused on-page optimization.' },
+    { title: 'Strategy Execution', description: 'Data-driven roadmaps and efficient implementation of growth-focused SEO tactics.' },
+    { title: 'Link Building', description: 'Acquiring high-authority backlinks through efficient white-hat outreach and digital PR.' },
   ];
 
   return (
@@ -220,16 +220,18 @@ export function ZAboutSection() {
           <div className="relative">
             <div className="relative aspect-square max-w-md mx-auto">
               <div className="absolute inset-4 bg-gradient-to-br from-primary/20 to-accent/20 rounded-3xl" />
-              <div className="absolute inset-0 bg-card border border-border rounded-3xl flex items-center justify-center">
-                <span className="text-8xl font-bold text-muted-foreground/10">
-                  {siteConfig.name.charAt(0)}
-                </span>
+              <div className="absolute inset-0 bg-card border border-border rounded-3xl flex items-center justify-center overflow-hidden">
+                <img
+                  src="/mohid.jpeg"
+                  alt={siteConfig.name}
+                  className="w-full h-full object-cover"
+                />
               </div>
               <div className="absolute -top-4 -right-4 bg-card border border-border rounded-xl px-4 py-2 shadow-lg">
                 <span className="text-sm font-medium">SEO Expert</span>
               </div>
               <div className="absolute -bottom-4 -left-4 bg-primary text-primary-foreground rounded-xl px-4 py-2 shadow-lg">
-                <span className="text-sm font-medium">6+ Years</span>
+                <span className="text-sm font-medium">5+ Years</span>
               </div>
             </div>
           </div>
@@ -241,12 +243,12 @@ export function ZAboutSection() {
               Hi, I'm {siteConfig.name}
             </h2>
             <p className="text-muted-foreground mb-6">
-              With over 6 years of experience in SEO, I've helped businesses across various
+              With over 5 years of experience in SEO, I've helped businesses across various
               industries achieve remarkable growth in organic traffic and revenue.
             </p>
 
             <div className="flex flex-wrap gap-2 mb-6">
-              {skills.slice(0, 8).map((skill) => (
+              {skills.map((skill) => (
                 <span
                   key={skill}
                   className="px-3 py-1.5 bg-muted rounded-lg text-sm text-foreground"
