@@ -8,7 +8,7 @@ export const siteConfig = {
   ogImage: '/og-image.jpg',
   author: 'Mohid Ali',
   location: 'Pakistan',
-  email: 'contact@mohidali.com',
+  email: 'mohidali.upwork@gmail.com',
   social: {
     twitter: 'https://twitter.com/mohidali',
     linkedin: 'https://linkedin.com/in/mohidali',
@@ -26,17 +26,31 @@ export const navigation = [
 
 export const services = [
   {
-    id: 'technical-seo',
-    title: 'Technical SEO',
-    description: 'Comprehensive technical audits, site speed optimization, structured data implementation, and crawlability improvements to ensure search engines can efficiently index your content.',
-    icon: 'Code',
+    id: 'local-seo',
+    title: 'Local SEO',
+    description: 'Google Business Profile optimization, local keyword targeting, and citation management to dominate local search results and attract nearby customers.',
+    icon: 'MapPin',
     features: [
-      'Site architecture optimization',
-      'Core Web Vitals improvement',
-      'Schema markup implementation',
-      'XML sitemap optimization',
-      'Robots.txt configuration',
-      'Mobile-first optimization',
+      'Google Business Profile optimization',
+      'Local keyword targeting',
+      'NAP consistency audit',
+      'Review management strategy',
+      'Local schema markup',
+      'Geo-targeted content',
+    ],
+  },
+  {
+    id: 'seo-audit',
+    title: 'SEO Audit & Strategy',
+    description: 'In-depth SEO audits with actionable recommendations and custom strategies aligned with your business goals and competitive landscape.',
+    icon: 'Search',
+    features: [
+      'Comprehensive site audit',
+      'Competitor analysis',
+      'Keyword opportunity analysis',
+      'Content strategy development',
+      'ROI-focused recommendations',
+      'Monthly reporting & tracking',
     ],
   },
   {
@@ -68,45 +82,31 @@ export const services = [
     ],
   },
   {
-    id: 'local-seo',
-    title: 'Local SEO',
-    description: 'Google Business Profile optimization, local keyword targeting, and citation management to dominate local search results and attract nearby customers.',
-    icon: 'MapPin',
+    id: 'technical-seo',
+    title: 'Technical SEO',
+    description: 'Comprehensive technical audits, site speed optimization, structured data implementation, and crawlability improvements to ensure search engines can efficiently index your content.',
+    icon: 'Code',
     features: [
-      'Google Business Profile optimization',
-      'Local keyword targeting',
-      'NAP consistency audit',
-      'Review management strategy',
-      'Local schema markup',
-      'Geo-targeted content',
+      'Site architecture optimization',
+      'Core Web Vitals improvement',
+      'Schema markup implementation',
+      'XML sitemap optimization',
+      'Robots.txt configuration',
+      'Mobile-first optimization',
     ],
   },
   {
-    id: 'ecommerce-seo',
-    title: 'E-commerce SEO',
-    description: 'Product page optimization, category structure improvements, and conversion-focused SEO strategies tailored for online stores.',
-    icon: 'ShoppingCart',
+    id: 'content-optimization',
+    title: 'Content Optimization',
+    description: 'SEO-focused content refinement that improves readability, keyword relevance, and search intent alignment to increase rankings and engagement.',
+    icon: 'PenTool',
     features: [
-      'Product page optimization',
-      'Category page structure',
-      'Product schema markup',
-      'Faceted navigation handling',
-      'Inventory-based SEO',
-      'Conversion rate optimization',
-    ],
-  },
-  {
-    id: 'seo-audit',
-    title: 'SEO Audit & Strategy',
-    description: 'In-depth SEO audits with actionable recommendations and custom strategies aligned with your business goals and competitive landscape.',
-    icon: 'Search',
-    features: [
-      'Comprehensive site audit',
-      'Competitor analysis',
-      'Keyword opportunity analysis',
-      'Content strategy development',
-      'ROI-focused recommendations',
-      'Monthly reporting & tracking',
+      'Content SEO optimization',
+      'Search intent alignment',
+      'Keyword density optimization',
+      'Content structure improvement',
+      'Readability enhancement',
+      'Content refresh strategy',
     ],
   },
 ];
@@ -120,7 +120,6 @@ export const skills = [
   'Keyword Research',
   'Content Strategy',
   'Local SEO',
-  'E-commerce SEO',
   'Google Analytics',
   'Google Search Console',
   'Ahrefs',
@@ -128,7 +127,6 @@ export const skills = [
   'Screaming Frog',
   'Core Web Vitals',
   'Schema Markup',
-  'International SEO',
 ];
 
 export const tools = [
@@ -174,9 +172,9 @@ export const experience = [
 ];
 
 export const stats = [
-  { value: '500+', label: 'Projects Completed' },
-  { value: '150M+', label: 'Organic Impressions' },
-  { value: '50M+', label: 'Traffic Generated' },
+  { value: '300+', label: 'Projects Completed' },
+  { value: '1M+', label: 'Organic Impressions' },
+  { value: '100k+', label: 'Traffic Generated' },
   { value: '98%', label: 'Client Satisfaction' },
 ];
 
