@@ -146,28 +146,32 @@ export const tools = [
 
 export const experience = [
   {
-    year: '2024',
-    title: 'Senior SEO Consultant',
-    company: 'Freelance',
-    description: 'Providing strategic SEO consulting for enterprise clients and high-growth startups across multiple industries.',
+    year: '2025',
+    title: 'Assistant Manager – Local SEO',
+    company: 'Pexdel',
+    description:
+      'Leading local SEO strategy for service businesses — managing GBP optimization, on-page improvements, citation & NAP consistency, and delivering competitive audits with actionable performance reports.',
   },
   {
-    year: '2022',
-    title: 'SEO Lead',
-    company: 'Digital Marketing Agency',
-    description: 'Led SEO strategy for 20+ clients, managing a team of SEO specialists and driving consistent organic growth.',
+    year: '2023',
+    title: 'Assistant Team Lead – Local SEO',
+    company: 'Cyngro',
+    description:
+      'Managed GBP setups, reinstatements, and monthly reporting for 300+ international clients. Mentored junior SEOs, streamlined link-building workflows, and developed custom Chrome extensions to fill gaps in existing SEO tooling.',
+  },
+  {
+    year: '2021',
+    title: 'SEO Specialist – CMS & Technical SEO',
+    company: '10 Techies',
+    description:
+      'Handled on-page and off-page SEO across WordPress sites — keyword research, meta optimization, internal linking, site speed, and indexing fixes. Tracked performance using Ahrefs, SEMrush, and Google Search Console.',
   },
   {
     year: '2020',
-    title: 'SEO Specialist',
-    company: 'E-commerce Company',
-    description: 'Managed SEO for a large e-commerce platform, implementing technical improvements and content strategies.',
-  },
-  {
-    year: '2018',
-    title: 'Junior SEO Analyst',
-    company: 'Marketing Startup',
-    description: 'Started career in SEO, learning fundamentals of keyword research, on-page optimization, and analytics.',
+    title: 'SEO Analyst',
+    company: 'Freelance',
+    description:
+      'Provided SEO consulting for local businesses — keyword research, on-page optimization, competitor analysis, and content strategy to improve organic visibility and search rankings.',
   },
 ];
 
